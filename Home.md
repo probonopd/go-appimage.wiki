@@ -2,7 +2,9 @@
 
 ## Core target UX
 
-Target user experience the AppImage founder (probonopd) cares about first and foremost, as (believe it or not) he is an application developer and an end user, too.
+Target user experience the AppImage founder (probonopd) cares about first and foremost, as (believe it or not) he is an application developer and an end user, too. It is what you get if you just use the tools provided as part of the AppImage core.
+
+We acknowledge that in addition to the Core target UX, a vibrant and diverse community around AppImage has been building different solutions with different target UX, and we want those community-provided solutions to integrate nicely into the larger AppImage ecosystem in a compatible/interoperable way. For this reason, there is also a "Target UX for use in community-provided tools" described further below.
 
 ### Target UX for appimagebuild
 
