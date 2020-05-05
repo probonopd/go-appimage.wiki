@@ -1,5 +1,7 @@
 # Welcome to the go-appimage wiki!
 
+go-appimage is a work-in-progress re-implementation of the fundamental AppImage tools.
+
 ## Core target UX
 
 Target user experience the AppImage founder (probonopd) cares about first and foremost, as (believe it or not) he is an application developer and an end user, too. It is what you get if you just use the tools provided as part of the AppImage core.
