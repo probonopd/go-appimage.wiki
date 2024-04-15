@@ -1,6 +1,10 @@
-# Welcome to the go-appimage wiki!
+# Welcome to the go-appimage wiki
 
-go-appimage is a work-in-progress re-implementation of the fundamental AppImage tools.
+* **End users** interested in using AppImages, please see
+https://github.com/probonopd/go-appimage/tree/master/src/appimaged
+
+* **Application deveopers** intending to make AppImages, please see
+https://github.com/probonopd/go-appimage/tree/master/src/appimaged
 
 ## Core target UX
 
